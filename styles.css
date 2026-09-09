@@ -522,6 +522,13 @@ footer{background:#041B30;color:#fff;position:relative;overflow:hidden}.footer-w
 }
 @media(prefers-reduced-motion:reduce){.gallery-final .gallery-overlay > span{animation:none !important}}
 
+/* Unified typography and centered event details */
+*,*::before,*::after{font-family:"Outfit",sans-serif !important}
+.detail-grid{grid-template-columns:repeat(4,minmax(0,1fr));justify-content:center}
+.detail-card{text-align:center;align-items:center}
+@media(max-width:1150px){.detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.detail-grid{grid-template-columns:1fr}}
+
 /* FINAL CRISP CAPTION OVERRIDE — no blur, high-contrast type + textured theme pill */
 .gallery-grid-v2 .gallery-overlay > span,
 .gallery-final .gallery-overlay > span{
@@ -566,3 +573,6 @@ footer{background:#041B30;color:#fff;position:relative;overflow:hidden}.footer-w
   filter:drop-shadow(0 1px 1px rgba(4,29,53,.35)) !important;
   transform:none !important;
 }
+
+/* Keep Outfit as the final font choice across every text element. */
+*,*::before,*::after{font-family:"Outfit",sans-serif !important}
